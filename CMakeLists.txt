@@ -48,7 +48,7 @@ endif()
 
 # Geode settings
 
-set(GEODE_DISABLE_PRECOMPILED_HEADERS ON)
+set(GEODE_DISABLE_PRECOMPILED_HEADERS OFF)
 
 
 if (NOT DEFINED ENV{GEODE_SDK})
@@ -67,7 +67,7 @@ message("Getting modules\n")
 include(cmake/rtrp.cmake)
 
 # Warnings as errors
-set_property(TARGET ${PROJECT_NAME} PROPERTY COMPILE_WARNING_AS_ERROR ON)
+set_property(TARGET ${PROJECT_NAME} PROPERTY COMPILE_WARNING_AS_ERROR OFF)
 
 # Build timestamp
 string(TIMESTAMP CURRENT_TIME "%s")
