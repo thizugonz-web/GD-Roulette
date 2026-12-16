@@ -21,7 +21,7 @@ bool BaseCustomAlertLayer::createBasics(const BaseCustomAlertData& alertData)
     else
         m_mainLayer->setTouchPriority(alertData.priority);
     // this is what FLAlertLayer::incrementForcePrio does
-    director->getTouchDispatcher()->registerForcePrio(this, 2);
+    director->getTouchDispatcher()->registerForcePrio(this, 2, false);
 
     CCSize winSize = director->getWinSize();
     bg = cocos2d::extension::CCScale9Sprite::create(alertData.bgTextureName, alertData.bgRect);
